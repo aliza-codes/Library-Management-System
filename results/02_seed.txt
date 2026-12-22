@@ -1,0 +1,6 @@
+books         500
+copies        1500
+loans         50400
+members       2000
+reservations  0
+staff         4

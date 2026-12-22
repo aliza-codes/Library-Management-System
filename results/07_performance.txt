@@ -1,0 +1,88 @@
+Indexes created
+[
+  {
+    "query": "P1 Member by email",
+    "before": {
+      "plan": "COLLSCAN",
+      "returned": 1,
+      "keys": 0,
+      "docs": 2000,
+      "ms": 0
+    },
+    "after": {
+      "plan": "EXPRESS_IXSCAN",
+      "returned": 1,
+      "keys": 1,
+      "docs": 1,
+      "ms": 0
+    }
+  },
+  {
+    "query": "P2 Member loan history",
+    "before": {
+      "plan": "SORT > COLLSCAN",
+      "returned": 27,
+      "keys": 0,
+      "docs": 50400,
+      "ms": 15
+    },
+    "after": {
+      "plan": "FETCH > IXSCAN",
+      "returned": 27,
+      "keys": 27,
+      "docs": 27,
+      "ms": 0
+    }
+  },
+  {
+    "query": "P3 Overdue loans",
+    "before": {
+      "plan": "SORT > COLLSCAN",
+      "returned": 202,
+      "keys": 0,
+      "docs": 50400,
+      "ms": 17
+    },
+    "after": {
+      "plan": "FETCH > IXSCAN",
+      "returned": 202,
+      "keys": 202,
+      "docs": 202,
+      "ms": 0
+    }
+  },
+  {
+    "query": "P4 Loans in one week",
+    "before": {
+      "plan": "COLLSCAN",
+      "returned": 475,
+      "keys": 0,
+      "docs": 50400,
+      "ms": 19
+    },
+    "after": {
+      "plan": "FETCH > IXSCAN",
+      "returned": 475,
+      "keys": 475,
+      "docs": 475,
+      "ms": 1
+    }
+  },
+  {
+    "query": "P5 Book by ISBN",
+    "before": {
+      "plan": "COLLSCAN",
+      "returned": 1,
+      "keys": 0,
+      "docs": 500,
+      "ms": 0
+    },
+    "after": {
+      "plan": "EXPRESS_IXSCAN",
+      "returned": 1,
+      "keys": 1,
+      "docs": 1,
+      "ms": 0
+    }
+  }
+]

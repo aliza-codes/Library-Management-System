@@ -1,0 +1,69 @@
+
+=== CREATE book ===
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b2960f2817c0f4c2d99b0a2')
+}
+
+=== CREATE member ===
+{
+  acknowledged: true,
+  insertedId: ObjectId('6b2960f2817c0f4c2d99b0a3')
+}
+
+=== READ one ===
+{
+  title: 'MongoDB in Practice',
+  authors: [
+    {
+      name: 'Sara Khan'
+    }
+  ],
+  category: 'Databases'
+}
+
+=== READ with filter, sort, limit ===
+[
+  {
+    title: 'MongoDB in Practice',
+    year: 2026
+  },
+  {
+    title: 'Modern Databases, Vol. 59',
+    year: 2025
+  },
+  {
+    title: 'Fundamentals of Databases, Vol. 224',
+    year: 2023
+  }
+]
+
+=== UPDATE set and push ===
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+=== UPDATE many ===
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+=== DELETE member ===
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+
+=== DELETE book ===
+{
+  acknowledged: true,
+  deletedCount: 1
+}

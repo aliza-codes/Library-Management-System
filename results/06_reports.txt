@@ -1,0 +1,175 @@
+
+=== R1. Top 5 most borrowed books ===
+[
+  {
+    title: 'Introduction to Databases, Vol. 334',
+    timesBorrowed: 132
+  },
+  {
+    title: 'Applied History, Vol. 360',
+    timesBorrowed: 129
+  },
+  {
+    title: 'Essentials of Mathematics, Vol. 27',
+    timesBorrowed: 128
+  },
+  {
+    title: 'Modern History, Vol. 96',
+    timesBorrowed: 128
+  },
+  {
+    title: 'Modern Business, Vol. 492',
+    timesBorrowed: 128
+  }
+]
+
+=== R2. Monthly issues in 2026 ===
+[
+  {
+    _id: '2026-01',
+    loans: 2282
+  },
+  {
+    _id: '2026-02',
+    loans: 2085
+  },
+  {
+    _id: '2026-03',
+    loans: 2306
+  },
+  {
+    _id: '2026-04',
+    loans: 2248
+  },
+  {
+    _id: '2026-05',
+    loans: 2260
+  },
+  {
+    _id: '2026-06',
+    loans: 2196
+  },
+  {
+    _id: '2026-07',
+    loans: 2199
+  },
+  {
+    _id: '2026-08',
+    loans: 2345
+  },
+  {
+    _id: '2026-09',
+    loans: 2162
+  },
+  {
+    _id: '2026-10',
+    loans: 2178
+  },
+  {
+    _id: '2026-11',
+    loans: 1632
+  },
+  {
+    _id: '2026-12',
+    loans: 265
+  }
+]
+
+=== R3. Borrowing by category ===
+[
+  {
+    _id: 'History',
+    loans: 7251
+  },
+  {
+    _id: 'Business',
+    loans: 6882
+  },
+  {
+    _id: 'Databases',
+    loans: 6507
+  },
+  {
+    _id: 'Mathematics',
+    loans: 6275
+  },
+  {
+    _id: 'Programming',
+    loans: 6081
+  },
+  {
+    _id: 'Artificial Intelligence',
+    loans: 5921
+  },
+  {
+    _id: 'Literature',
+    loans: 5757
+  },
+  {
+    _id: 'Networks',
+    loans: 5726
+  }
+]
+
+=== R4. Fines collected and outstanding ===
+[
+  {
+    _id: 'collected',
+    amountPKR: 450100,
+    loans: 12851
+  },
+  {
+    _id: 'outstanding',
+    amountPKR: 73490,
+    loans: 2128
+  }
+]
+
+=== R5. Activity by member type ===
+[
+  {
+    _id: 'student',
+    loans: 30216,
+    borrowers: 1194,
+    avgPerBorrower: 25.3
+  },
+  {
+    _id: 'faculty',
+    loans: 10464,
+    borrowers: 418,
+    avgPerBorrower: 25
+  },
+  {
+    _id: 'public',
+    loans: 9720,
+    borrowers: 388,
+    avgPerBorrower: 25.1
+  }
+]
+
+=== R6. Overdue dashboard ($facet) ===
+[
+  {
+    totals: [
+      {
+        _id: null,
+        overdue: 202,
+        estimatedFinePKR: Long('16930')
+      }
+    ],
+    byAge: [
+      {
+        _id: 1,
+        loans: 86
+      },
+      {
+        _id: 8,
+        loans: 100
+      },
+      {
+        _id: 15,
+        loans: 16
+      }
+    ]
+  }
+]

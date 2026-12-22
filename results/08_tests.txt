@@ -1,0 +1,26 @@
+TC01 | Insert valid member | Success | Success | PASS
+TC02 | Duplicate member email | Duplicate key error | Duplicate key error | PASS
+TC03 | Duplicate ISBN | Duplicate key error | Duplicate key error | PASS
+TC04 | Missing required name | Validation error | Validation error | PASS
+TC05 | Invalid email format | Validation error | Validation error | PASS
+TC06 | Invalid member type | Validation error | Validation error | PASS
+TC07 | Negative available copies | Validation error | Validation error | PASS
+TC08 | Due date before issue date | Validation error | Validation error | PASS
+TC09 | Second open loan on same copy | Duplicate key error | Duplicate key error | PASS
+TC10 | Issue an available copy | Success | Success | PASS
+TC11 | Issue an already issued copy | Copy is not available | Copy is not available | PASS
+TC12 | Exceed borrowing limit | Borrowing limit reached | Borrowing limit reached | PASS
+TC13 | Failed issue is rolled back | Success | Success | PASS
+TC14 | Late return: 6 days = PKR 60 | Success | Success | PASS
+TC15 | Return a copy with no open loan | No open loan for this copy | No open loan for this copy | PASS
+TC16 | Reserve a book | Success | Success | PASS
+TC17 | Duplicate pending reservation | Duplicate key error | Duplicate key error | PASS
+TC18 | Return holds copy for reserver | Success | Success | PASS
+TC19 | Other member cannot take held copy | Copy is not available | Copy is not available | PASS
+TC20 | Reserver collects held copy | Success | Success | PASS
+TC21 | Email lookup uses an index | Success | Success | PASS
+TC22 | Copy counters match copy statuses | Success | Success | PASS
+TC23 | Renew a loan twice | Success | Success | PASS
+TC24 | Third renewal refused | Renewal limit reached | Renewal limit reached | PASS
+
+TOTAL 24  PASSED 24  FAILED 0

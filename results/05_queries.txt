@@ -1,0 +1,105 @@
+
+=== Q1. Overdue loans, oldest first ===
+[
+  {
+    memberName: 'Iqra Khan',
+    bookTitle: 'Essentials of Artificial Intelligence, Vol. 35',
+    dueDate: ISODate('2026-12-05T00:00:00.000Z')
+  },
+  {
+    memberName: 'Ali Ahmed',
+    bookTitle: 'Modern Databases, Vol. 123',
+    dueDate: ISODate('2026-12-05T00:00:00.000Z')
+  },
+  {
+    memberName: 'Ahmed Chaudhry',
+    bookTitle: 'Applied History, Vol. 218',
+    dueDate: ISODate('2026-12-05T00:00:00.000Z')
+  }
+]
+
+=== Q2. Full-text search on title/author ===
+[
+  {
+    title: 'Introduction to Artificial Intelligence, Vol. 223',
+    score: 1.2
+  },
+  {
+    title: 'Fundamentals of Artificial Intelligence, Vol. 274',
+    score: 1.2
+  },
+  {
+    title: 'Applied Artificial Intelligence, Vol. 471',
+    score: 1.2
+  }
+]
+
+=== Q3. Databases OR Programming, 2022+, with a copy free ===
+[
+  {
+    title: 'Modern Databases, Vol. 59',
+    year: 2025,
+    availableCopies: 2
+  },
+  {
+    title: 'Fundamentals of Databases, Vol. 224',
+    year: 2023,
+    availableCopies: 2
+  },
+  {
+    title: 'Advanced Databases, Vol. 206',
+    year: 2022,
+    availableCopies: 2
+  }
+]
+
+=== Q4. Members with unpaid fines ===
+[
+  {
+    member: 'Faisal Hussain',
+    due: 230
+  },
+  {
+    member: 'Saad Raza',
+    due: 200
+  },
+  {
+    member: 'Fatima Hussain',
+    due: 200
+  }
+]
+
+=== Q5. Books never currently on loan in a category (anti-join) ===
+[
+  {
+    title: 'Introduction to Databases, Vol. 424'
+  },
+  {
+    title: 'Introduction to Databases, Vol. 487'
+  },
+  {
+    title: 'Applied Databases, Vol. 499'
+  }
+]
+
+=== Q6. Members who reached their borrowing limit ===
+[
+  {
+    membershipNo: 'LIB-00191',
+    name: 'Fatima Raza',
+    type: 'public',
+    activeLoans: 2
+  },
+  {
+    membershipNo: 'LIB-00198',
+    name: 'Danish Butt',
+    type: 'public',
+    activeLoans: 2
+  },
+  {
+    membershipNo: 'LIB-00399',
+    name: 'Zainab Butt',
+    type: 'public',
+    activeLoans: 2
+  }
+]
